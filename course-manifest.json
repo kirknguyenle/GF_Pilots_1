@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "ENGR 000 — Made Up Engineering Course",
-  "exportedAt": "2026-12-03T09:06:39.235Z",
+  "exportedAt": "2026-12-06T20:59:56.846Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -33,7 +33,7 @@
               "title": "Session 0",
               "published": true,
               "format": "a4",
-              "updatedAt": 1796288551772,
+              "updatedAt": 1796590766951,
               "slides": [
                 {
                   "id": "page-syllabus-s1",
@@ -136,22 +136,6 @@
               "slides": [
                 {
                   "id": "page-w1-assets-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-w1-update",
-              "title": "Update",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796091990725,
-              "slides": [
-                {
-                  "id": "page-w1-update-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
