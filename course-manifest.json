@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-08T22:31:16.168Z",
+  "exportedAt": "2026-12-09T05:24:55.753Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -48,7 +48,8 @@
                       "y": 57,
                       "w": 680,
                       "h": 326,
-                      "content": "Träumerin 4: (Dreamer 4)\n\nHer fans called her VH, short for Verzweiflung Heilen (translated to: “cure despair”) \nBecause if you saw her emblem, you knew you were going home. \nAs a pilot, she didn’t have kill marks, she marked for every 100 lives saved. \nBut she punched the wrong suit, at the wrong Gala\n\nThe courts deemed her unfit for pilot work until the next mental assessment cycle. \nAssigned to command a penal cadre, under an uncaring sector command. \nIn order to still save lives, her cadre must be perfect, unquestioning, an extension of her will. \nShe will do whatever it takes to accomplish that.\n\n\n"
+                      "content": "Träumerin 4: (Dreamer 4)\n\nHer fans called her VH, short for Verzweiflung Heilen (translated to: “cure despair”) \nBecause if you saw her emblem, you knew you were going home. \nAs a pilot, she didn’t have kill marks, she marked for every 100 lives saved. \nBut she punched the wrong suit, at the wrong Gala\n\nThe courts deemed her unfit for pilot work until the next mental assessment cycle. \nAssigned to command a penal cadre, under an uncaring sector command. \nIn order to still save lives, her cadre must be perfect, unquestioning, an extension of her will. \nShe will do whatever it takes to accomplish that.\n\n\n",
+                      "zIndex": 1
                     }
                   ],
                   "strokes": []
@@ -64,9 +65,69 @@
                       "title": "Notes",
                       "x": 64,
                       "y": 64,
-                      "w": 480,
-                      "h": 220,
-                      "content": "Her Last Vital Frame:\n"
+                      "w": 644,
+                      "h": 262,
+                      "content": "Her Last Vital Frame:\nVFA-494-K\n\nPrototype Lightweight Autocrat Frame.\nCode-name: Kaleidoscope\n\nWas the next generation of prince frames, sent out to poster girl pilots for testing. \nProgram was canceled after recent shifts in Foundation party politics",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796793686739-2pi",
+                      "type": "svg",
+                      "title": "Program Logo",
+                      "x": 407,
+                      "y": 400,
+                      "w": 376,
+                      "h": 212,
+                      "svgItems": [
+                        {
+                          "kind": "circle",
+                          "x": 225,
+                          "y": 123,
+                          "w": 224,
+                          "h": 224,
+                          "stroke": "#008040",
+                          "fill": "#008000",
+                          "sw": 3
+                        },
+                        {
+                          "kind": "arrow",
+                          "x1": 141,
+                          "y1": 199,
+                          "x2": 291,
+                          "y2": 37,
+                          "stroke": "#0080c0",
+                          "sw": 3
+                        },
+                        {
+                          "kind": "arrow",
+                          "x1": 307,
+                          "y1": 205,
+                          "x2": 153,
+                          "y2": 35,
+                          "stroke": "#0080c0",
+                          "sw": 3
+                        },
+                        {
+                          "kind": "text",
+                          "x": 204,
+                          "y": 49,
+                          "text": "VFLX",
+                          "stroke": "#0f172a",
+                          "sw": 1,
+                          "rot": 0
+                        },
+                        {
+                          "kind": "text",
+                          "x": 301,
+                          "y": 229,
+                          "text": "Missrya Arms",
+                          "stroke": "#8000ff",
+                          "sw": 1,
+                          "rot": 0
+                        }
+                      ],
+                      "svgMarkup": "<svg viewBox=\"0 0 460 245\" width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"225\" cy=\"123\" r=\"112\" fill=\"#008000\" stroke=\"#008040\" stroke-width=\"3\"/><g><line x1=\"141\" y1=\"199\" x2=\"291\" y2=\"37\" stroke=\"#0080c0\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"291,37 288.3,48.7 279.5,40.5\" fill=\"#0080c0\"/></g><g><line x1=\"307\" y1=\"205\" x2=\"153\" y2=\"35\" stroke=\"#0080c0\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"153,35 164.4,38.7 155.5,46.7\" fill=\"#0080c0\"/></g><text x=\"204\" y=\"49\" font-family=\"Inter, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">VFLX</text><text x=\"301\" y=\"229\" font-family=\"Inter, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8000ff\">Missrya Arms</text></svg>",
+                      "zIndex": 2
                     }
                   ],
                   "strokes": []
