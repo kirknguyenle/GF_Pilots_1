@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T05:24:55.753Z",
+  "exportedAt": "2026-12-09T06:24:26.048Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -28,6 +28,34 @@
           "title": "Lore",
           "expanded": true,
           "pages": [
+            {
+              "id": "page-1796765780840",
+              "title": "Main",
+              "published": true,
+              "format": "a4",
+              "updatedAt": 1796796273817,
+              "slides": [
+                {
+                  "id": "page-1796765780840-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796766143242",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "### Setting: The Graveyard\n\n\n\n\n\n\n\n\n\n[Map Link](https://star-system-generator.vercel.app/catalogue?sid=my_starmap-psyche-sextans-279&preset=console)",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            },
             {
               "id": "page-1796767951589",
               "title": "Handler: Träumerin 4",
