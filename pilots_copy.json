@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T20:53:34.124Z",
+  "exportedAt": "2026-12-10T01:13:05.202Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -416,6 +416,37 @@
                       "zIndex": 1
                     }
                   ],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796865146760",
+      "title": "Appendix",
+      "color": "#b91c1c",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796865146760",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796865146760",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796865146760,
+              "slides": [
+                {
+                  "id": "page-1796865146760-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
                   "strokes": []
                 }
               ]
