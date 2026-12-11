@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-11T03:03:01.134Z",
+  "exportedAt": "2026-12-11T03:04:51.631Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -500,10 +500,10 @@
                       "id": "card-1796957421187-ugw",
                       "type": "markdown",
                       "title": "Requistions",
-                      "x": 552,
-                      "y": 278,
-                      "w": 709,
-                      "h": 437,
+                      "x": 557,
+                      "y": 284,
+                      "w": 704,
+                      "h": 431,
                       "content": "# Requisitions\n\n### Snoop\n### When you poke through someone’s stuff, spend Heat and roll.\nOn an 8-10, ask 1-2, and deepen your Bond with them:\\\n●\nWhat illegal item do I find?\\\n●\nWhat embarrassing thing do I show off to\neveryone?\\\n●\nWhat valuable thing do I pocket?\\\n●\nWhat personal thing do I leave ruined or defiled?\\\n●\nWhat do I find that could be used as proof of rebel\nactivity?\\\nOn an 11+, ask 1-2, and you trash the rest of their stuff,\nleaving it a mess. Damage any relevant Assets.\\\nOn a 7-, ask 1, but also ask “what are you glad I\nmissed?\n\n\n### Overwhelming Firepower\n\nWhen you All Out Assault, on an 11+, you can damage a\nsecond enemy Asset\n",
                       "zIndex": 4
                     }
@@ -519,8 +519,8 @@
                       "id": "card-1796957589776-aig",
                       "type": "markdown",
                       "title": "Requistions",
-                      "x": 0,
-                      "y": 31,
+                      "x": 5,
+                      "y": 32,
                       "w": 774,
                       "h": 683,
                       "content": "# Requisitions (cont)\n\n### Compliance Virus\n### When you infect a Frame with your virus while in her cockpit, she becomes Infected. This infection spreads to anyone who links with her.\n●\nGirls who are infected can have that infection\npurged by you while touching her to give her an\norder as though you were higher Status than her.\\\n●\nFrames who are infected can have the infection\npurged by you at any time to inflict sudden and\nterrible pain on their Pilots, which acts as an\nimmediate 11+ for Enforcement Initiative\n\n\n### Personal Firearm\nYou are given a pistol and access to ammunition. Add it\nas a Girl Asset. If you ever lose it, you can get it back the\nnext time you roll an 8+ to Go Off-Duty.\n\n\n### Master’s Dog\nDeepen your Bond with your Handler. While you have an\nIntense Bond with your Handler, you can add +2 or -2\nafter rolling to Go Off-Duty, and are allowed to sleep in\nyour Handler’s room.\n\n\n### Pavlov’s Soldier\nWhen you Keep Your Head, if you’re obeying orders,\nyou may always take the following two regardless of\nyour other choices.\\\n●\nI’m a good soldier.\\\n●\nThis feels as good as sex.",
