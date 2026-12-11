@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-11T02:13:40.413Z",
+  "exportedAt": "2026-12-11T03:03:01.134Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -308,7 +308,7 @@
     },
     {
       "id": "sec-1796867634581",
-      "title": "Hound Dossiers",
+      "title": "Hound Dossiers (Also Character Sheets )",
       "color": "#7f1d1d",
       "expanded": true,
       "subsections": [
@@ -328,7 +328,216 @@
                   "id": "page-1796867634581-s1",
                   "format": "16:9",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1796955236152",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Basic Lore and Description Here!\n\n### art if you want it too!",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1796955450482",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796956212400",
+                      "type": "markdown",
+                      "title": "Sex Play",
+                      "x": 8,
+                      "y": 305,
+                      "w": 494,
+                      "h": 416,
+                      "content": "# Sex Play\n### When you have sex with someone, spend Heat and roll.\n#### On an 8-10, you were perfect. Ask them for a favour. If\nthey refuse, you may give them a Tag.\n#### On an 11+, you were perfect. Choose a play, which they\nmust immediately make, and you make any decisions for\nthem.\n#### On a 7-, you couldn’t live up to your image. They give you\na Tag and weaken your Bond.\n#### Objectively Beautiful\nWhen you Keep Your Head, you’re always\nsexy enough,\nregardless of your choices.\n#### You can mark one of your own Tags to adjust your roll\nwhen you Flirt",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796955736915",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 8,
+                      "y": 31,
+                      "w": 497,
+                      "h": 275,
+                      "content": "# Girl Type: Princess\n\n### Personal Bonds and NPC Bonds:\nExample Girl\\\nExample NPC\n\n\n\n\n\n### Intense Bonds\nExample Intense Bond\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1796956319014",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 506,
+                      "y": 27,
+                      "w": 769,
+                      "h": 525,
+                      "content": "# To a Higher Standard\n### Pick 1 standard you’re held to, and a Girl you have a Bond with picks 1. Your Handler picks 1, and the one they pick additionally counts as an order.\nReport on your cadre mates behavior and activities.\\\nAlways refer to Girls by their official pronouns (it/its)\\\nAlways be kind, helpful, and obedient towards civilians and base staff, unless it would contradict your other orders.\\\nTake care of your Handler’s day-to-day — cleaning their weapons, making their bed, pouring their tea.\\\nNever show weakness or hesitancy in front of an underling.\\\nPresent yourself as finely-groomed and impeccably dressed at all times.\\\nNever act in a way that would stain your family’s name.\\\nEncourage any young girls you meet to take the aptitude test to become a pilot.\\\nNever have a romantic relationship with any of your cadremates (your Handler may designate you an appropriate alternative partner).\n_____________________________________________\n### So long as you uphold your standards during off-duty, you have the following benefits:\n●\nYou may use she/her pronouns while you are the\nAce.\\\n●\nAt the end of each mission, raise your Status. if you\nare the Ace, take a Permission.\\\n●\nNPCs will follow your orders, unless they have a\nreason not to.",
+                      "zIndex": 3
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1796956589919",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796956628995",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 2,
+                      "y": 31,
+                      "w": 537,
+                      "h": 431,
+                      "content": "# Show Dog\n### When you Go Off-Duty, regardless of what you rolled, also pick 1:\n●\nStart a trend or controversy, giving a Tag to an NPC\n(risks Punishment)\\\n●\nPut someone in the public eye and give them a Tag\n(risks Punishment)\\\n●\nSend a message to someone (risks Punishment)\\\n●\nSmile, do as you’re told, and take no risks\n### And 1 from this list as well, gaining a Bond with the affected NPC.\n●\nAn NPC who saw your appearance wants to fuck\nyou.\\\n●\nAn NPC who saw your appearance wants to own\nyou.\\\n●\nAn NPC who saw your appearance wants to kill you\\\n●\nAn NPC who saw your appearance wants to be you.",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796956792069",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 15,
+                      "y": 520,
+                      "w": 242,
+                      "h": 193,
+                      "content": "# Identities: \n\n### Pretty:\n### Malfunctioning:\n### Programmed:\n### Perfect:",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1796956738670",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 558,
+                      "y": 32,
+                      "w": 643,
+                      "h": 270,
+                      "content": "# Callsign: \n# Frame Name:\n# Legal Pronouns\n# Status\n# Heat\n# Permissions\n",
+                      "zIndex": 3
+                    },
+                    {
+                      "id": "card-1796956870185",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 557,
+                      "y": 335,
+                      "w": 657,
+                      "h": 124,
+                      "content": "# Tags:",
+                      "zIndex": 4
+                    },
+                    {
+                      "id": "card-1796956896286",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 280,
+                      "y": 493,
+                      "w": 452,
+                      "h": 219,
+                      "content": "# Girl Assets:\n",
+                      "zIndex": 5
+                    },
+                    {
+                      "id": "card-1796956913032",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 766,
+                      "y": 494,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Notes\n",
+                      "zIndex": 6
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1796956940570",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796956993330-3vb",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": -1,
+                      "y": 30,
+                      "w": 556,
+                      "h": 263,
+                      "content": "# Frame Type: Princess\n\n### Frame Assets\n#### Cloak Film\n#### Vindication Rifle\n\n\n### Permission Trigger:\n#### Gain an additional Permission when you Go Off Duty if you’ve brought your Handler a Rebel prisoner or evidence of your cadremates disobedience.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796957145311-349",
+                      "type": "markdown",
+                      "title": "Sex Play",
+                      "x": 2,
+                      "y": 306,
+                      "w": 501,
+                      "h": 409,
+                      "content": "# Enforcement Initiative\n### When you take hold of someone, spend Heat and roll.\n#### On an 8-10, they can’t escape your grasp. If they are a Girl, NPC, or Handler, they become Helpless against you\n#### On an 11+, as an 8-10, but you must immediately Punish them as your Handler instructs.\n#### On a 7-, choose 2:\n●\nAsk how they slip your grip, escaping you.\\\n●\nAsk what they take from your person.\\\n●\nAsk what Tag they give you.\\\n●\nYou got it all wrong, and your Handler expresses\ntheir disapproval. Lower your Status.\\\n●\nYou hesitate, and they may make you Helpless in\nreturn if they have a weapon on hand.",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1796957331869",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 563,
+                      "y": 30,
+                      "w": 645,
+                      "h": 224,
+                      "content": "# Obedience Conditioning\n### Your job is to enforce your Handler’s rules. So long as you are not The Dog, you gain the following benefits\n● You are considered ‘trusted’ by the Foundation when\nit comes to determining truth.\\\n●\nYou can always volunteer to carry out Punishments.\\\n●\nAny NPC who is not a superior officer you accuse of rebel activity will be locked up until proven innocent.\n",
+                      "zIndex": 3
+                    },
+                    {
+                      "id": "card-1796957421187-ugw",
+                      "type": "markdown",
+                      "title": "Requistions",
+                      "x": 552,
+                      "y": 278,
+                      "w": 709,
+                      "h": 437,
+                      "content": "# Requisitions\n\n### Snoop\n### When you poke through someone’s stuff, spend Heat and roll.\nOn an 8-10, ask 1-2, and deepen your Bond with them:\\\n●\nWhat illegal item do I find?\\\n●\nWhat embarrassing thing do I show off to\neveryone?\\\n●\nWhat valuable thing do I pocket?\\\n●\nWhat personal thing do I leave ruined or defiled?\\\n●\nWhat do I find that could be used as proof of rebel\nactivity?\\\nOn an 11+, ask 1-2, and you trash the rest of their stuff,\nleaving it a mess. Damage any relevant Assets.\\\nOn a 7-, ask 1, but also ask “what are you glad I\nmissed?\n\n\n### Overwhelming Firepower\n\nWhen you All Out Assault, on an 11+, you can damage a\nsecond enemy Asset\n",
+                      "zIndex": 4
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1796957584673",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796957589776-aig",
+                      "type": "markdown",
+                      "title": "Requistions",
+                      "x": 0,
+                      "y": 31,
+                      "w": 774,
+                      "h": 683,
+                      "content": "# Requisitions (cont)\n\n### Compliance Virus\n### When you infect a Frame with your virus while in her cockpit, she becomes Infected. This infection spreads to anyone who links with her.\n●\nGirls who are infected can have that infection\npurged by you while touching her to give her an\norder as though you were higher Status than her.\\\n●\nFrames who are infected can have the infection\npurged by you at any time to inflict sudden and\nterrible pain on their Pilots, which acts as an\nimmediate 11+ for Enforcement Initiative\n\n\n### Personal Firearm\nYou are given a pistol and access to ammunition. Add it\nas a Girl Asset. If you ever lose it, you can get it back the\nnext time you roll an 8+ to Go Off-Duty.\n\n\n### Master’s Dog\nDeepen your Bond with your Handler. While you have an\nIntense Bond with your Handler, you can add +2 or -2\nafter rolling to Go Off-Duty, and are allowed to sleep in\nyour Handler’s room.\n\n\n### Pavlov’s Soldier\nWhen you Keep Your Head, if you’re obeying orders,\nyou may always take the following two regardless of\nyour other choices.\\\n●\nI’m a good soldier.\\\n●\nThis feels as good as sex.",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796957734561",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 782,
+                      "y": 31,
+                      "w": 478,
+                      "h": 683,
+                      "content": "# Potential Rebels",
+                      "zIndex": 2
+                    }
+                  ],
                   "strokes": []
                 }
               ]
