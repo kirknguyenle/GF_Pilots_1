@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-11T03:04:51.631Z",
+  "exportedAt": "2026-12-11T23:46:03.286Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -341,6 +341,117 @@
                       "zIndex": 1
                     }
                   ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1797032074498",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797032077233",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": -1,
+                      "y": -2,
+                      "w": 337,
+                      "h": 722,
+                      "content": "# Keep Your Head\n### When you keep your head, say what you’re trying to make it through, spend Heat, and roll.\nOn an 8-10, choose 2 you are, and 1 you definitely aren’t. Ask your Handler if it’s enough to make it out the other side.\\\n●\nI’m desperate enough\\\n●\nI’m sexy enough\\\n●\nI’m tough enough\\\n●\nI’m vicious enough\\\n●\nI’m in control of myself\\\nOn an 11+, you’re desperate, tough, vicious, and sexy, but you’re definitely not in control. Take a Tag, and ask your Handler if it’s enough to make it out the other side.\\\nOn a 7-, you can only choose 1 you are, and the others you definitely aren’t. Ask your Handler if it’s enough to make it out the other side.\n",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797032111496",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 335,
+                      "y": 84,
+                      "w": 464,
+                      "h": 637,
+                      "content": "# Put Someone Beneath You\n### When you put someone beneath you, spend Heat, and roll.\nOn an 8-10, choose 2.\\\n●\nYou insult her, hurt, or beat her, and it sticks. Give her a Tag.\\\n●\nLower her Status.\\\n●\nWeaken one of her Bonds (with you or with someone else).\\\nOn an 11+, choose 1 from above and then 1 from below.\\\n●\nPick one of her Tags. She can’t choose to reject it unless you agree.\\\n●\nPhysically put her beneath you, pinning her down. Ask how she plays it now.\\\n●\nIf her Status is lower than yours or you’re acting on orders from someone with a higher Status than her, Punish her.\\\nOn a 7-, she can pick 1 from either list to do to you instead, or damage one of your Assets and leave you bleeding.",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1797032207568",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 804,
+                      "y": 2,
+                      "w": 473,
+                      "h": 718,
+                      "content": "# Flirt\n### When you flirt with someone, say with who, and spend Heat. Then roll.\nOn an 8-10, it’s easy. Each of you can unmark 2 of your Identities, and ask her 1. If you follow through on giving her what she wants, Deepen your Bond.\\\n●\nWho do you want me to hurt?\\\n●\nWho do you want me to be?\\\n●\nWhat do you want me to hide?\\\n●\nHow could I alleviate your fears?\\\n●\nWhat do you want me to call you?\\\n●\nDo you want to fuck me? If we have an Intense Bond, you won’t be able to restrain yourself.\\\nOn an 11+, tell her how you go too far. As an 8-10, but also pick 1:\\\n●\nUnless you make a play or damage an Asset to escape now, you’re Helpless against me unless someone interrupts.\\\n●\nOur Handler notices us and makes a play in response.\\\n●\nI owe you now. You can give me a Tag, and I can’t say no to you until I’ve embraced or rejected it.\\\nOn a 7-, ask “why are you drawing away from me?” Weaken your Bond with her. She can unmark an Identity of her own and can pick 1 to ask you.",
+                      "zIndex": 3
+                    },
+                    {
+                      "id": "card-1797032346936",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 334,
+                      "y": 3,
+                      "w": 463,
+                      "h": 80,
+                      "content": "# Girl Plays & Rules",
+                      "zIndex": 4
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1797032375242",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797032386288",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 1,
+                      "y": 1,
+                      "w": 523,
+                      "h": 394,
+                      "content": "# Disobey Orders\n### When you disobey a direct order from a superior, spend Heat, and then roll. If a Foundation member notices, you’ll have to lower your Status.\nOn an 8-10, you can disobey, and pick 1. If your Handler finds out, they’ll Punish you.\n●\nGive yourself a Tag and gain 1-2 Heat.\\\n●\nReject a Tag.\\\n●\nTell someone to follow you. If they act immediately and without thinking, they can.\\\nOn an 11+, you can disobey, but only if you act now and without thinking. Gain 2 Heat. If your Handler finds out, they’ll Punish you.\\\nOn a 7-, your programming halts you in your tracks, and you can’t bring yourself to fight back. You cannot disobey. Your Handler will likely still Punish you if they find out.",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797032477743",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 1,
+                      "y": 401,
+                      "w": 525,
+                      "h": 273,
+                      "content": "# Receive Orders\n### When someone of a higher Status gives you an order, choose a response:\n●\nFollow the order obediently, making plays if\nnecessary.\\\n●\nFollow the order without thinking, making plays if\nnecessary.\\\n●\nFollow the order (pick 1) hesitantly, while mouthing\noff, with gritted teeth — making plays if necessary.\\\n●\nMake a play to Disobey Orders.",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1797032526196",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 525,
+                      "y": 1,
+                      "w": 532,
+                      "h": 678,
+                      "content": "# Heat\n### Spend to add +1 to a roll. If you have 5 or more, you must\nspend all of it.\n# Identities\n### Act in a way that reinforces your identity to gain 1-3 Heat.\n# Tags\n● Girls. Other players can mark a Girl’s Tag to add +1/-1 to her roll. A Tag marked twice must be Embraced, becoming an Identity, or rejected. Only 1 tag can be marked per roll.\\\n● Handler Tags. Spend to choose:\n○\nAsk your Handler for a favor\\\n○\nAttract their full and undivided attention\\\n○\nCompel them to act on a tag, and if they refuse, they’ll have to take a moment to compose themselves\\\n● Gorgon Tags. Tags used will grant +1/-1 to rolls against the Gorgon. Marking 2 or more Tags in 1 roll will allow the Gorgon to remove a Tag\\\n● NPC Tags. Tags used will grant +1/-1 to rolls against NPCs, and shape their self-identity # Bonds\n● Personal. Tags add +2/-2 instead of +1/-1.\\\n● Intimate. You want to fuck her and can communicate through eye contact or touch.\\\n# Girl Requisitions\nCreature Comforts, Privacy, Visiting Home, Retirement\n\n",
+                      "zIndex": 3
+                    },
+                    {
+                      "id": "card-1797032686887",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 1059,
+                      "y": 0,
+                      "w": 220,
+                      "h": 212,
+                      "content": "# Frame Requisitions\nAsset Installment, Ability Unlock, Frame Grafting, Frame\nSwap",
+                      "zIndex": 4
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796867634581-s1797032711772",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
                   "strokes": []
                 },
                 {
