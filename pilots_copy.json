@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-11T23:46:03.286Z",
+  "exportedAt": "2026-12-12T01:10:10.551Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -451,7 +451,41 @@
                   "id": "page-1796867634581-s1797032711772",
                   "format": "16:9",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1797033984757",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 477,
+                      "y": 81,
+                      "w": 593,
+                      "h": 323,
+                      "content": "# All-Out Assault\n### When you see an opening and take it, spend Heat and\nroll.\nOn an 8-10, hit them hard, and use an Asset to destroy, restrain, or disable an opposing Asset. Unless the table agrees their Asset has a vast advantage over yours in the Conversation, damage their Asset.\\\nOn an 11+, as an 8-10, but your Handler chooses 1-2:\\\n●\nAnything that reasonably could be destroyed as collateral damage will be.\\\n●\nYour Handler makes a Play.\\\n●\nDamage one of your own Assets.\\\nOn a 7-, you slam into them and they don’t budge. They\ndamage one of your Assets, and your Handler will make a\nplay.",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797033850303-727",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 479,
+                      "y": -3,
+                      "w": 463,
+                      "h": 80,
+                      "content": "# Frame Plays",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1797033865707",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": -4,
+                      "y": 2,
+                      "w": 478,
+                      "h": 529,
+                      "content": "# Engage the Enemy\n### When you hold your own on the battlefield, spend Heat and roll.\nOn an 8-10, choose 2:\\\n●\nUse an asset to pin them down, entrap them, or constrain their movements.\\\n● Use an asset to blast forwards, closing the distance between you.\\\n● Use an asset to drive them back and describe the new circumstances you force them into.\\\n● Use an asset to get yourself around, behind, above, under, or away from them.\\\n● Use an asset to hide yourself or take cover.\\\n● Use an asset to break through or shatter something.\\\n● Use an asset to protect or stand in front of something.\\\n● Use an asset to lure them out.\\\nOn an 11+, choose 3, and an Asset you used becomes\ndamaged.\\\nOn a 7-, choose 1, and an Asset you used becomes\ndamaged.",
+                      "zIndex": 3
+                    }
+                  ],
                   "strokes": []
                 },
                 {
@@ -3457,7 +3491,26 @@
                       "y": 64,
                       "w": 672,
                       "h": 1029,
-                      "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### ",
+                      "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### Doner Arms: \n#### Doner Arms is a major military contractor for the Solar Imperial Directorate\n\n### Ga Trung Systems:\n#### Major military contractor, specializing in energy weapons\n\n\n### Albatross Arms: \n#### Prolific Weapons manufacture, small arms, kinetic weapons, etc",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796865146760-s1797037120576",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797037711134",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 21,
+                      "y": 65,
+                      "w": 747,
+                      "h": 1045,
+                      "content": "# Technologies and Sci-Fi Jargon\n\n",
                       "zIndex": 1
                     }
                   ],
