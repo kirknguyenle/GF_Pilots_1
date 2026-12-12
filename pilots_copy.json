@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-12T01:10:10.551Z",
+  "exportedAt": "2026-12-12T04:31:29.049Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -3487,10 +3487,10 @@
                       "id": "card-1796952376747",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 64,
-                      "y": 64,
-                      "w": 672,
-                      "h": 1029,
+                      "x": 29,
+                      "y": 65,
+                      "w": 741,
+                      "h": 1031,
                       "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### Doner Arms: \n#### Doner Arms is a major military contractor for the Solar Imperial Directorate\n\n### Ga Trung Systems:\n#### Major military contractor, specializing in energy weapons\n\n\n### Albatross Arms: \n#### Prolific Weapons manufacture, small arms, kinetic weapons, etc",
                       "zIndex": 1
                     }
@@ -3510,7 +3510,26 @@
                       "y": 65,
                       "w": 747,
                       "h": 1045,
-                      "content": "# Technologies and Sci-Fi Jargon\n\n",
+                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796865146760-s1797047688111",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797047691565-hmq",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 25,
+                      "y": 70,
+                      "w": 747,
+                      "h": 1045,
+                      "content": "# Gorgon Terms\n### Space-Fairing Gorgon:\n#### A Kaiju sized Gorgon, capable of interstellar/orbital travel.\n\n### Hangers:\n#### Smaller Gorgons that hang onto space-fairing class Gorgons\n\n\n",
                       "zIndex": 1
                     }
                   ],
