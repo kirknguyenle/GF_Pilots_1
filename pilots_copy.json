@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-16T01:02:21.548Z",
+  "exportedAt": "2026-12-17T00:34:25.996Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -655,9 +655,9 @@
                       "title": "Notes",
                       "x": 64,
                       "y": 64,
-                      "w": 624,
-                      "h": 319,
-                      "content": "# Orbital Ring Starchaser:\nStarchaser was a massive orbital ring shipyard built by the Kathargi Star Empire Eons ago. \nIt was then settled by humans some 2000 years ago. \n\nIt is unknown how it survived the AW Calamity",
+                      "w": 670,
+                      "h": 1059,
+                      "content": "# Orbital Ring Starchaser:\nStarchaser was a massive orbital ring shipyard built by the Kathargi Star Empire Eons ago. \nIt was then settled by humans some 2000 years ago. \n\nIt is unknown how it survived the AW Calamity\n\n\n\n\\\nStarchaser is split into 6 sectors of equal surface area. Examined in isolation, it is clear from what remains, that each sector once possessed ",
                       "zIndex": 1
                     }
                   ],
@@ -3403,6 +3403,25 @@
                   "strokes": []
                 },
                 {
+                  "id": "page-1796865146760-s1797392053532",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797392055378",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 47,
+                      "y": 72,
+                      "w": 727,
+                      "h": 1041,
+                      "content": "# Military Jargon\n\n### SWACS: \n#### Space-Borne Warning and Control System. Ship, usually of cruiser displacement, dedicated to tracking, assessing, and directing engagement of vessels, frame-likes, etc in large scale engagements across entire star systems, or sometimes larger distances. ",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
                   "id": "page-1796865146760-s1797037120576",
                   "format": "a4",
                   "grid": "dots",
@@ -3415,7 +3434,7 @@
                       "y": 65,
                       "w": 747,
                       "h": 1045,
-                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n### CNS Relay Circuit: \n#### The CNS Relay Circuit is an ancient piece of technology. An ingenious technology, designed and proliferated millennia ago, by a long forgotten stellar empire. It creates a seamless link between any electronic system, and any being with a central nervous system. Such a connection allows the user to transcend the limitations of the electromechanical, and that of their flesh. This connection is not without risk however, as by its nature, nothing can be hidden on either side.",
+                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n### CNS Relay Circuit: \n#### The CNS Relay Circuit is an ancient piece of technology. An ingenious technology, designed and proliferated millennia ago, by a long forgotten stellar empire. It creates a seamless link between any electronic system, and any being with a central nervous system. Such a connection allows the user to transcend the limitations of the electromechanical, and that of their flesh. This connection is not without risk however, as by its nature, nothing can be hidden on either side.\n\n\n### Frame-Likes\n#### Due to the proliferation of the CNS relay circuit, as well as other critical technologies, individually piloted mechs are extremely common. ",
                       "zIndex": 1
                     }
                   ],
