@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-22T08:03:45.571Z",
+  "exportedAt": "2026-12-23T00:01:55.376Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -3475,7 +3475,7 @@
                       "y": 67,
                       "w": 747,
                       "h": 1053,
-                      "content": "# Actual Science Terms \n#### But plain English definitions <br/>\n<br/>\n<br/>\n\n### Isotropic: \n#### A material that is functionally has the exact same structure in any arbitrary direction. Think, a block of metal vs a cake. \n### Crystal: \n#### A solid material that at an atomic level, has a repeating pattern of atoms arrayed in a 3d structure. \n### Specific Impulse: \n#### Essentially the efficiency/gas mileage of a given rocket motor. (In other words, its basically the amount of push a rocket gives, divided by how quickly it used its fuel) So in this case, bigger number means that you can burn for longer (for a given thrust)\n\n",
+                      "content": "# Actual Science Terms \n#### But plain English definitions <br/>\n<br/>\n<br/>\n\n### Isotropic: \n#### A material that is functionally has the exact same structure in any arbitrary direction. Think, a block of metal vs a cake. \n### Crystal: \n#### A solid material that at an atomic level, has a repeating pattern of atoms arrayed in a 3d structure. \n### Specific Impulse: \n#### Essentially the efficiency/gas mileage of a given rocket motor. (In other words, its basically the amount of push a rocket gives, divided by how quickly it uses its fuel) So in this case, bigger number means that you can burn for longer (for a given thrust)\n\n",
                       "zIndex": 1
                     }
                   ],
